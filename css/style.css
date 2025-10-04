@@ -1,0 +1,64 @@
+header{
+    background-color: #E5E5E5;
+}
+
+h1{
+    background-color:  #C4C4C4;
+    color: #005677;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+section{
+    h2{background-color: #C4C4C4;}
+    h2{color: #005677;}
+    margin-bottom: 50px;
+    
+}
+
+.datos{
+    font-weight: bold;
+}
+
+.datosP{
+    font-style: italic;
+    font-weight: bold;
+}
+
+footer{
+    text-align: center;
+    background-color: #005677;
+    color: black;
+    height: 37px; 
+}
+
+.expLAB{
+    padding-bottom: 40px;
+}
+
+.FormAc{
+    padding-bottom: 20px;
+}
+
+.DatosPersonales{
+    padding-bottom: 20px;
+}
+
+.Instagram{
+    width: 20px;
+    height: 20px;
+    top: 996px;
+    left: 772px;
+}
+
+.Linkedin{
+    width: 20px;
+    height: 20px;
+    top: 996px;
+    left: 818px;
+} 
+
+footer p{
+    text-align: center;
+    color: white;
+}
